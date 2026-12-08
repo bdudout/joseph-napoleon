@@ -1,3 +1,6 @@
 .DS_Store
 __pycache__/
 *.pyc
+
+# copie privée de pages tierces (Cryptiana), jamais publiée
+sources/chaulnes/
