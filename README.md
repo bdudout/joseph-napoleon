@@ -45,10 +45,10 @@ Mise à jour : éditer `content/fr/*.html` et `content/en/*.html` (même structu
 
 ## Données
 
-- `data/cryptogramme-planche-vilcoq.txt` : les 325 groupes de la page 3, relus sur la planche de 1969 (Persée) ;
+- `data/cryptogramme-planche-vilcoq.txt` : les 325 groupes de la page publiée, relus sur la planche de 1969 (Persée) ;
   8 groupes diffèrent de la transcription en ligne (`data/lecture.json`, clé `corrections_transcription`).
 - `data/table-1812-entrees.json` : les 226 entrées de la table du Grand Chiffre de 1812 lues pour ce travail
-  (graphie de la table ; « ? » = lecture douteuse ; les entrées 851 et 1051 sont cachées par une pliure).
+  (graphie de la table ; « ? » = lecture douteuse ; les entrées 851 et 1051 sont sur une pliure (851 illisible, attesté par Oman ; 1051 en partie lisible)).
 - `data/lecture.json` : lecture ligne à ligne et notes sur les groupes douteux.
 - `python3 analysis/decode.py` : décodage ligne à ligne ; `python3 analysis/control.py TEXTE.txt` : contrôle par
   permutations (modèle de langue appris sur un texte de référence indépendant).

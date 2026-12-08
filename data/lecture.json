@@ -63,24 +63,24 @@
    "en": "“Compagnie, s” in the table; read “com-” (“compte”, account) as a hypothesis"
   },
   "851": {
-   "fr": "case cachée par une pliure de la table sur les deux photographies ; « ni » par hypothèse",
-   "en": "entry hidden by a fold of the table in both photographs; “ni” as a hypothesis"
+   "fr": "case sur une pliure, illisible sur les photographies ; « ni » attesté ailleurs (Oman, cité par Tomokiyo, napoleon2)",
+   "en": "entry on a fold, illegible in the photographs; “ni” attested elsewhere (Oman, quoted by Tomokiyo, napoleon2)"
   },
   "1051": {
-   "fr": "case cachée par une pliure ; « ité » imposé par « réitérées »",
-   "en": "entry hidden by a fold; “ité” required by “réitérées”"
+   "fr": "case sur une pliure ; traces partielles compatibles avec « ité », imposé par « réitérées »",
+   "en": "entry on a fold; partial traces compatible with “ité”, required by “réitérées”"
   },
   "356": {
    "fr": "la planche porte 356 (« préjudice ») ; le sens exige 656 (« quel ») : faute probable du chiffreur ou du copiste",
    "en": "the plate reads 356 (“préjudice”); the sense requires 656 (“quel”): probable slip by the encoder or copyist"
   },
   "325": {
-   "fr": "la planche porte 325 (« paix ») ; 225 (« un point ») conviendrait : faute probable",
-   "en": "the plate reads 325 (“paix”); 225 (full stop) would fit: probable slip"
+   "fr": "la planche porte 325 (« paix ») ou 225 : le premier chiffre est ambigu ; un point (225 ou 355 dans la table) conviendrait",
+   "en": "the plate reads 325 (“paix”) or 225: the first digit is ambiguous; a full stop (225 or 355 in the table) would fit"
   },
   "495": {
-   "fr": "lu « car, t » dans la table ; le mot exige « cen »",
-   "en": "read “car, t” in the table; the word requires “cen”"
+   "fr": "lu « Cen, t » dans la table (relecture du 8/12/2026 ; « Can, t » non exclu) : « concentration » probable",
+   "en": "read “Cen, t” in the table (re-reading of 8/12/2026; “Can, t” not excluded): “concentration” probable"
   },
   "320": {
    "fr": "lu « C » dans la table ; « exigeât » attendrait « t »",
@@ -95,8 +95,8 @@
    "en": "“E”: ending of “mise”"
   },
   "1086": {
-   "fr": "« sous » : lecture de la table à confirmer",
-   "en": "“sous”: table reading to be confirmed"
+   "fr": "« sous » : lecture de la table à confirmer (« Sujet » exclu)",
+   "en": "“sous”: table reading to be confirmed (“Sujet” ruled out)"
   }
  }
 }
